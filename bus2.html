@@ -1,0 +1,97 @@
+<html>
+    <head>
+        <title>BUSINESS STUDIES FORM 2 </title>
+        <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        <style>
+            input::placeholder{
+                color:blue;
+            }
+            p4{
+                           position: relative;
+                            left:300px;
+               }
+            input{
+                border-radius:50px;
+            }
+            h1{
+                color:green;
+                position:relative;
+                left:400px;
+                font-size:25px;
+            }
+            p1,p2,p3{
+                color:black;
+                position: relative;
+                left:200px;
+                font-size:22px;
+            }
+            fieldset{
+                width:600px;
+            }
+            form{
+                position: relative;
+                left:300px;
+            }
+            nav{
+                background-color:green;
+                border-top-right-radius:50px;
+                border-top-left-radius:50px;
+                font-size:40px;
+                width:1300px;
+                position:relative;
+                left:10px;
+                
+            }
+               
+             a{
+               position:relative;
+               left:300px;
+                background-color:green ;
+                color:white;
+                font-size:25px;
+                border:1px solid green ;  
+              border-radius:50px;  
+                text-decoration:none;     
+                         }
+                         .jumbotron{
+                             width:1300px;
+                             position:relative;
+                             left:10px;
+                         }
+                         
+            </style>
+    </head>
+    <body>
+        <h1>BUSINESS FORM  TWO</h1>
+        <nav>
+         <a href="home.html">HOME   </a>
+        <a href="form1.html">FORM 1   </a>
+        <a href="form3.html">FORM 3   </a>
+        <a href="form4.html">FORM 4   </a>
+        </nav>
+        <div class="jumbotron">
+        <p1>In this page  you will enter student admission and score in the BUSINESS STUDIES examination</p1><br>
+        <p2>Ensure you confirm the students marks that your entered in provided spaces and the student admission</p2><br>
+        <p3>This page is for entering BUSINESS STUDIES marks for FORM 2 students</p3><br><br>
+        <form method="post" action="http://localhost:3200/submit">
+            <fieldset>
+                <div class="form-group">
+            <label>STUDENT ADM:
+                <input type="number" class="form-control" name="adm" placeholder="Enter student admission..">
+            </label> 
+            </div>
+            <div class="form-group">
+            <label>BUSINESS SCORE:
+                <input type="number" class="form-control" name="score" placeholder="Enter business score...">
+            </label>
+            </div>
+            <button type="submit" class="btn btn-default">SUBMIT</button>
+        </fieldset>
+        </form><br> 
+        </div>
+        </body>
+        </html>
